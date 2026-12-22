@@ -18,8 +18,11 @@ jobs:
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@main
 
-      - name: Check flake
-        run: nix flake check --all-systems
+      - name: Evaluate flake on all systems
+        run: nix flake check --all-systems --no-build
+
+      - name: Run native flake checks
+        run: nix flake check
 
       - name: Show flake info
         run: nix flake show
