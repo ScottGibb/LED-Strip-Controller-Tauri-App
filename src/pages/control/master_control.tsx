@@ -63,6 +63,12 @@ export function MasterControlPage() {
               />
               {(() => {
                 switch (selectedFadeType) {
+                  case FadeType.None:
+                    return (
+                      <p className="self-center text-center">
+                        Apply {selectedColour} without fading.
+                      </p>
+                    );
                   case FadeType.RgbControl:
                     return (
                       <RgbColourPicker
