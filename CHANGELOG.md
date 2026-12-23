@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/ScottGibb/LED-Strip-Controller-Tauri-App/compare/v1.2.1...v1.2.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* hide the colour picker for None in master control ([0be96f6](https://github.com/ScottGibb/LED-Strip-Controller-Tauri-App/commit/0be96f631c34c9c0554034c485b084ab2ab054b8))
+
 ## [1.2.1](https://github.com/ScottGibb/LED-Strip-Controller-Tauri-App/compare/v1.2.0...v1.2.1) (2026-10-16)
 
 ### Bug Fixes
