@@ -10,7 +10,7 @@
     "postinstall": "bun2nix -o bun.nix"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@tauri-apps/plugin-log": "~2.10.1",
     "daisyui": "^5.7.50",
     "react-colorful": "^5.8.1",
