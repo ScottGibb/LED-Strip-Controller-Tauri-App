@@ -95,7 +95,6 @@ jobs:
                 !contains(github.event.head_commit.message, 'skip fix') &&
                 '--fix' || '' }}
           VALIDATE_ALL_CODEBASE: true
-
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
           # ADD YOUR CUSTOM ENV VARIABLES HERE TO OVERRIDE VALUES OF
